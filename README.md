@@ -1,78 +1,51 @@
-<h1 align="center">Sandip Pathe</h1>
-<h3 align="center">Technical founder building AI systems for regulated, workflow-heavy domains</h3>
+<div align="center">
+  <h1><code>S A N D I P &nbsp; P A T H E</code></h1>
+  <p><i>making LLMs behave like real software.</i></p>
+  <p>
+    <a href="mailto:sandippathe9689@gmail.com">email</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/sandippathe/">linkedin</a> &nbsp;·&nbsp;
+    <a href="https://sandippathe.vercel.app">site</a>
+  </p>
+</div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sandippathe/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:sandippathe9689@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://sandippathe.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<br />
+
+Grew up in rural Maharashtra, taught myself to code, and haven't stopped shipping since.
+
+Most AI products look great in a 30-second demo and fall apart the moment real users touch them. I like working on the unglamorous parts that actually make software hold up: deterministic evals, sub-second latency, clean data pipelines, and cutting the token bloat nobody is watching.
+
+### Selected Work
+
+- **Anaya** ([CLI Scanner](https://github.com/sandip-pathe/anaya-scan) · [Legal](https://github.com/sandip-pathe/arin)) — Compliance-as-code CLI (`pip install anaya`) that runs inside CI/CD to catch regulatory violations at the PR level, plus a document intelligence tool for contract parsing, clause extraction, and citation-grounded Q&A. `Python` `TypeScript` `Next.js` `GitHub Apps API`
+- **[Mira](https://github.com/sandip-pathe/mira)** & **[Blissm](https://github.com/sandip-pathe/blissm)** — Voice-first mental support companion running under 850ms end-to-end latency, evolved from an earlier mobile mental health app. `React Native` `Expo` `FastAPI` `WebRTC` `Firebase`
+- **[VibeCheck](https://github.com/sandip-pathe/vibe-check)** — Agentic browser automation and automated testing platform that simulates synthetic users across web flows and produces launch-readiness reports. `Next.js` `FastAPI` `Playwright`
+- **[Cartograph](https://github.com/sandip-pathe/Cartograph)** — Multi-tenant real-time e-commerce analytics platform with sub-500ms read guarantees, Server-Sent Events, and a working MCP server. `Next.js` `NestJS` `PostgreSQL` `Prisma`
+- **[Artha](https://github.com/sandip-pathe/artha-fe)** — Voice-native business intelligence assistant built around grounded database queries and low-latency streaming. `React` `FastAPI` `Supabase` `Redis` `LangGraph`
+
+### How I think
+
+- Boring plumbing beats clever prompting.
+- If a check requires a human to remember to run it, it will get skipped.
+- Measure latency in milliseconds, not vibes.
+- Small teams, direct feedback, zero theater.
+
+
+### Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,py,react,nextjs,fastapi,nodejs,nestjs,postgres,prisma,redis,docker,githubactions&theme=dark" alt="Tech Stack" />
 </p>
 
----
-
-### About
-
-I am a technical founder and full-stack AI engineer based in Mumbai, India. I grew up in rural Maharashtra, learned to code before college, and have spent the last few years building products across fintech compliance, legal workflows, research tooling, mental wellness, and AI automation.
-
-My current focus is **Anaya**, a developer-first compliance platform for regulated fintech teams. It scans codebases and pull requests against RBI, SEBI, DPDPA, and PCI DSS controls, then turns violations into checks, annotations, and remediation guidance that engineering teams can act on.
-
-I care most about systems where AI has to be useful, auditable, and grounded in real workflows.
-
----
-
-### Current Focus
-
-- **Anaya Compliance:** GitHub App, CLI scanner, and dashboard for compliance-as-code workflows.
-- **Reliable AI systems:** RAG, function calling, LangGraph/LangChain agents, evals, confidence scoring, and human-in-the-loop fallbacks.
-- **Founder learning:** moving from prototype to user evidence, especially in fintech, compliance, and developer tooling.
-
----
-
-### Technical Stack
-
-| Area | Tools |
-| --- | --- |
-| Frontend | React, Next.js, TypeScript, Tailwind CSS |
-| Backend | Python, FastAPI, Node.js, NestJS, REST APIs, WebSockets |
-| AI / LLMs | LangGraph, LangChain, OpenAI API, Claude API, RAG, function calling, MCP |
-| Data / Infra | PostgreSQL, Prisma, Redis, Supabase, Firebase, SQLite, Docker |
-| Cloud / DevOps | Vercel, Railway, GCP, Azure, GitHub Actions, Temporal |
-| Mobile | React Native, Expo, Kotlin |
-
----
-
-### Selected Builds
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **[Anaya Scan](https://github.com/sandip-pathe/anaya-scan)** + **[Anaya Dashboard](https://github.com/sandip-pathe/anaya-comp)** | Developer-first compliance tooling for Indian fintech teams: CLI scanner, GitHub App flow, and issue triage dashboard | Python, TypeScript, Next.js, GitHub Apps API |
-| **[Anaya Legal](https://github.com/sandip-pathe/arin)** | Legal document intelligence tool for document upload, summarization, clause analysis, translation, and follow-ups | Next.js, TypeScript, LLM APIs |
-| **[Artha](https://github.com/sandip-pathe/artha-fe)** | Voice-native AI business intelligence assistant for Indian merchants, built around grounded database queries | React, FastAPI, Supabase, Redis, LangGraph, GPT-4o |
-| **[Cartograph](https://github.com/sandip-pathe/Cartograph)** | Open-source ecommerce analytics starter kit with real-time events, Shopify/WooCommerce support, and MCP integration | Next.js, NestJS, PostgreSQL, Prisma, SSE |
-| **[VibeCheck](https://github.com/sandip-pathe/vibe-check)** | Agentic browser testing platform that simulates synthetic users and produces launch-readiness reports | Next.js, FastAPI, Playwright, LLM APIs |
-| **[Research Repo](https://github.com/sandip-pathe/rr)** | Research management and collaboration tool for notes, documents, and publication workflows | Next.js, TypeScript, Vercel |
-| **[Blissm](https://github.com/sandip-pathe/blissm)** | Mobile-first mental wellness / social app experiment | React Native, Expo, TypeScript |
-| **[Fetch](https://github.com/sandip-pathe/fetch)** | Lightweight cross-device clipboard sharing utility | Next.js, Firebase, Vercel |
-
-[View all repositories](https://github.com/sandip-pathe?tab=repositories)
-
----
 
 ### Research
 
-- **"Neural Network Classifier Using Decomposed PolSAR Images"** - IEEE IGARSS 2024
-- **"Performance Evaluation of Optimization Functions for Mangrove Detection"** - IEEE IGARSS 2024
+- *Neural Network Classifier Using Decomposed PolSAR Images* — IEEE IGARSS 2024
+- *Performance Evaluation of Optimization Functions for Mangrove Detection* — IEEE IGARSS 2024
 
 ---
 
-### Good Conversations For Me
+<p align="center">
+  Taking on focused engineering contracts (agents, evals, RAG/data pipelines) and high-ownership founding roles.<br />
+  If you're building something hard, <a href="mailto:sandippathe9689@gmail.com">say hi</a>.
+</p>
 
-- Fintech, compliance, risk, and developer tooling workflows
-- AI systems that need reliability, traceability, and human review
-- Early-stage founder / technical cofounder conversations
-- Contract work around AI workflows, automation, and full-stack product engineering
-
-**Contact:** [sandippathe9689@gmail.com](mailto:sandippathe9689@gmail.com) | [LinkedIn](https://www.linkedin.com/in/sandippathe/) | [Portfolio](https://sandippathe.vercel.app)
-
-<!---
-sandip-pathe/sandip-pathe is a special repository because its README.md appears on the GitHub profile.
---->
