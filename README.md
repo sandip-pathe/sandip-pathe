@@ -16,7 +16,7 @@ Most AI products look great in a 30-second demo and fall apart the moment real u
 
 ### Selected Work
 
-- **Anaya** ([CLI Scanner](https://github.com/sandip-pathe/anaya-scan) · [Legal](https://github.com/sandip-pathe/arin)) — Compliance-as-code CLI (`pip install anaya`) that runs inside CI/CD to catch regulatory violations at the PR level, plus a document intelligence tool for contract parsing, clause extraction, and citation-grounded Q&A. `Python` `TypeScript` `Next.js` `GitHub Apps API`
+- **Anaya** ([CLI Scanner](https://github.com/sandip-pathe/anaya) · [Legal](https://github.com/sandip-pathe/arin)) — Compliance-as-code CLI (`pip install anaya`) that runs inside CI/CD to catch regulatory violations at the PR level, plus a document intelligence tool for contract parsing, clause extraction, and citation-grounded Q&A. `Python` `TypeScript` `Next.js` `GitHub Apps API`
 - **[Mira](https://github.com/sandip-pathe/mira)** & **[Blissm](https://github.com/sandip-pathe/blissm)** — Voice-first mental support companion running under 850ms end-to-end latency, evolved from an earlier mobile mental health app. `React Native` `Expo` `FastAPI` `WebRTC` `Firebase`
 - **[VibeCheck](https://github.com/sandip-pathe/vibe-check)** — Agentic browser automation and automated testing platform that simulates synthetic users across web flows and produces launch-readiness reports. `Next.js` `FastAPI` `Playwright`
 - **[Cartograph](https://github.com/sandip-pathe/Cartograph)** — Multi-tenant real-time e-commerce analytics platform with sub-500ms read guarantees, Server-Sent Events, and a working MCP server. `Next.js` `NestJS` `PostgreSQL` `Prisma`
