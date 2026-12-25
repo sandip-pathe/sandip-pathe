@@ -10,8 +10,6 @@
 
 <br />
 
-Grew up in rural Maharashtra, taught myself to code, and haven't stopped shipping since.
-
 Most AI products look great in a 30-second demo and fall apart the moment real users touch them. I like working on the unglamorous parts that actually make software hold up: deterministic evals, sub-second latency, clean data pipelines, and cutting the token bloat nobody is watching.
 
 ### Selected Work
